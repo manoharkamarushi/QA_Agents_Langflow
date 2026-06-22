@@ -10,6 +10,8 @@ This directory contains the Langflow JSON export for **AI QA Buddy**, which defi
 
 ## Langflow Graph Architecture
 
+![Langflow Workflow Screenshot](flow_screenshot.png)
+
 The workflow consists of a clean, linear, and efficient conversational flow:
 
 ```mermaid
