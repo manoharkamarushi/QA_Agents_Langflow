@@ -13,6 +13,8 @@ This directory contains the Langflow JSON configuration file:
 
 ## Visual Graph Architecture
 
+![Langflow Workflow Screenshot](flow_screenshot.png)
+
 The workflow routes raw bug text inputs dynamically through a prompt engineering template node and feeds the resulting formatted instruction directly to a Groq LLM node.
 
 ```mermaid
